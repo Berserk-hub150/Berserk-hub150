@@ -10,4 +10,8 @@
 
 * 🎓 **[Moodle AI Skill Navigator](https://github.com/Berserk-hub150/moodle-ai-skill-navigator)** — personal open-source project
 * 🛡️ **[SkillHawk](https://github.com/Berserk-hub150/skillhawk)** — security scanner for AI Agent Skills, `SKILL.md` files, and MCP configurations
-* [![Total Stars](https://img.shields.io/github/stars/Berserk-hub150?style=for-the-badge&logo=github&label=Total%20Stars&color=F5B301)](https://github.com/Berserk-hub150?tab=repositories&sort=stargazers)
+<p align="center">
+  <a href="https://github.com/Berserk-hub150?tab=repositories&amp;sort=stargazers">
+    <img src="https://img.shields.io/github/stars/Berserk-hub150?style=for-the-badge&amp;logo=github&amp;label=Total%20Stars&amp;color=F5B301" alt="Stelle totali su GitHub">
+  </a>
+</p>
