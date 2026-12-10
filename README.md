@@ -12,5 +12,5 @@
     <img src="https://img.shields.io/github/stars/Berserk-hub150?style=for-the-badge&amp;logo=github&amp;label=Total%20Stars&amp;color=F5B301" alt="Total GitHub stars">
   </a>
   <br>
-  <sub>If a project helped you, give it a star.</sub>
+  <sub>If a project helped you, give it a little star🥲.</sub>
 </p>
