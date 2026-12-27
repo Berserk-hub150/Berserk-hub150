@@ -14,6 +14,11 @@
   <br>
   <sub>GitHub follower rankings · Dec 27, 2026</sub>
   <br><br>
+  <a href="https://leetcode.com/u/AleAle12/"><img src="assets/leetcode-global.svg" alt="LeetCode global rank #90"></a>
+  <a href="https://leetcode.com/u/AleAle12/"><img src="assets/leetcode-solved.svg" alt="3,873 LeetCode problems solved"></a>
+  <br>
+  <sub>LeetCode · AleAle12 · Dec 27, 2026</sub>
+  <br><br>
   <a href="https://github.com/Berserk-hub150?tab=followers">
     <img src="https://img.shields.io/github/followers/Berserk-hub150?style=for-the-badge&logo=github&label=Followers&color=5865F2" alt="GitHub followers">
   </a>
