@@ -9,6 +9,14 @@
 - 🛡️ **[SkillHawk](https://github.com/Berserk-hub150/skillhawk)** — Security scanner for AI agent skills, `SKILL.md` files, and MCP configurations.
 
 <p align="center">
+  <sub>▸ <a href="https://github.com/Berserk-hub150/github-stargazers-rewind">github-stargazers-rewind</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/github-world-records">github-world-records</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/leetcode-3000-4128">leetcode-3000-4128</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/PolyGlot">PolyGlot</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/Atlas">Atlas</a><br>
+  ▸ <a href="https://github.com/Berserk-hub150/OscarKings">OscarKings</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/SkipFlow">SkipFlow</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/MistralFit">MistralFit</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/ReferrerForge">ReferrerForge</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/YT-FreeFinder">YT-FreeFinder</a><br>
+  ▸ <a href="https://github.com/Berserk-hub150/ASCII-DEPTHS">ASCII-DEPTHS</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/VolumeGuard">VolumeGuard</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/StoryWeb">StoryWeb</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/RewindEverything">RewindEverything</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/github-profile-api-demo">github-profile-api-demo</a><br>
+  ▸ <a href="https://github.com/Berserk-hub150/RustCAD">RustCAD</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/FlowRust">FlowRust</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/LeetRank">LeetRank</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/Gambit-Grove">Gambit-Grove</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/CloneForge">CloneForge</a><br>
+  ▸ <a href="https://github.com/Berserk-hub150/page-abducted">page-abducted</a> &nbsp; ▸ <a href="https://github.com/Berserk-hub150/Il-pugno-della-luna">Il-pugno-della-luna</a></sub>
+</p>
+
+<p align="center">
   <a href="https://devtrack.live/top/country/italy"><img src="assets/rank-italy.svg" alt="Italy #9 by GitHub followers"></a>
   <a href="https://github.com/search?q=type%3Auser+followers%3A%3E4037&amp;type=users&amp;s=followers&amp;o=desc"><img src="assets/rank-global.svg" alt="Global #1,306 by GitHub followers"></a>
   <br>
